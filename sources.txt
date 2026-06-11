@@ -1,0 +1,227 @@
+# edu_cn_university_domain_allowlist_full.txt
+
+Generated: 2026-06-11T14:54:44.571Z
+Output domains: 3098
+Original normalized domains: 1339
+New domains not in original after normalization: 1742
+Original exact domains retained: yes
+
+Rules:
+- one domain per line, lowercase
+- only domains ending in .edu.cn
+- stripped URL protocol/path/port and common service prefixes such as www/admission/bkzs/mail
+- collapsed service subdomains under institution roots, e.g. admission.pku.edu.cn -> pku.edu.cn
+- did not collapse school subdomains under broad province/city edu.cn zones such as xxx.ah.edu.cn -> ah.edu.cn
+
+Sources:
+- /mnt/c/Users/54930/edu_cn_email_domains.txt (1355 raw matches after first-pass normalization)
+- /mnt/c/Users/54930/edu_cn_university_domain_allowlist.txt (1355 raw matches after first-pass normalization)
+- /tmp/gaokao_edu_cn_domains.txt (3665 raw matches after first-pass normalization)
+- /tmp/tmp.QNMsIwK2ps/chinese_universities.csv (547 raw matches after first-pass normalization)
+- /tmp/tmp.QNMsIwK2ps/demired_edu.json (1189 raw matches after first-pass normalization)
+- /tmp/tmp.QNMsIwK2ps/demired_edu.txt (1189 raw matches after first-pass normalization)
+- /tmp/tmp.QNMsIwK2ps/lcandy_universities_with_website.json (1734 raw matches after first-pass normalization)
+- /tmp/tmp.QNMsIwK2ps/xpunch_mysql.sql (0 raw matches after first-pass normalization)
+- /tmp/tmp.QNMsIwK2ps/xpunch_universities.json (0 raw matches after first-pass normalization)
+
+Sample additions:
+- 5aaa.edu.cn
+- abc.edu.cn
+- abtc.edu.cn
+- abtu.edu.cn
+- abvc.edu.cn
+- acac.edu.cn
+- acdt.edu.cn
+- acvtc.edu.cn
+- aeu.edu.cn
+- afc.edu.cn
+- afeu.edu.cn
+- ahau.edu.cn
+- ahavtc.edu.cn
+- ahbvc.edu.cn
+- ahcbxy.edu.cn
+- ahcme.edu.cn
+- ahdy.edu.cn
+- ahiec.edu.cn
+- ahiib.edu.cn
+- ahjgxy.edu.cn
+- ahjzu.edu.cn
+- ahkyzy.edu.cn
+- ahly.edu.cn
+- ahlyxy.edu.cn
+- ahpc.edu.cn
+- ahpu.edu.cn
+- ahsa.edu.cn
+- ahsdxy.ah.edu.cn
+- ahsdxy.edu.cn
+- ahsjxy.edu.cn
+- ahszu.edu.cn
+- ahty.edu.cn
+- ahua.edu.cn
+- ahwsjkxy.edu.cn
+- ahyz.edu.cn
+- ahzyygz.edu.cn
+- aiit.edu.cn
+- aisu.edu.cn
+- akszy.edu.cn
+- aku.edu.cn
+- amtc.edu.cn
+- aqmc.edu.cn
+- aqnu.edu.cn
+- aqvtc.edu.cn
+- artcah.edu.cn
+- asnc.edu.cn
+- asu.edu.cn
+- aufe.edu.cn
+- aust.edu.cn
+- avcmt.edu.cn
+- axhu.edu.cn
+- aycc.edu.cn
+- ayit.edu.cn
+- aynu.edu.cn
+- ayxy.edu.cn
+- ayyz.edu.cn
+- ayzy.edu.cn
+- baiyunu.edu.cn
+- bbc.edu.cn
+- bbgu.edu.cn
+- bbmc.edu.cn
+- bbmu.edu.cn
+- bcmc.edu.cn
+- bcnu.edu.cn
+- bcpl.edu.cn
+- bcsa.edu.cn
+- bctb.edu.cn
+- bcu.edu.cn
+- bda.edu.cn
+- bdu.edu.cn
+- beihua.edu.cn
+- besti.edu.cn
+- betltc.edu.cn
+- bfa.edu.cn
+- bfamcmc.edu.cn
+- bgu.edu.cn
+- bgy.edu.cn
+- bgypt.edu.cn
+- bhi.edu.cn
+- bhsvc.edu.cn
+- bhu.edu.cn
+- bhuwlxy.edu.cn
+- bhzyxy.edu.cn
+- bibt.edu.cn
+- biem.edu.cn
+- bift.edu.cn
+- bigc.edu.cn
+- bipt.edu.cn
+- bisu.edu.cn
+- bitc.edu.cn
+- bitzh.edu.cn
+- bjbuft.edu.cn
+- bjczy.edu.cn
+- bjfu.edu.cn
+- bjhvc.edu.cn
+- bjjt.edu.cn
+- bjmu.edu.cn
+- bjou.edu.cn
+- bjpc.edu.cn
+- bjpldx.edu.cn
+- bjtuhbxy.edu.cn
+- bjut.edu.cn
+- bjwlxy.edu.cn
+- bjypc.edu.cn
+- blcu.edu.cn
+- bnuz.edu.cn
+- bnuzh.edu.cn
+- boustead.edu.cn
+- bpi.edu.cn
+- bpu.edu.cn
+- bsu.edu.cn
+- bsuc.edu.cn
+- bszy.edu.cn
+- btc.edu.cn
+- btkyzy.edu.cn
+- btmc.edu.cn
+- btqy.edu.cn
+- btsvc.edu.cn
+- bttc.edu.cn
+- bttmskzy.edu.cn
+- bttzy.edu.cn
+- btu.edu.cn
+- bua.edu.cn
+- bucea.edu.cn
+- bucm.edu.cn
+- bucmdf.edu.cn
+- bupt.edu.cn
+- buu.edu.cn
+- bvca.edu.cn
+- bwu.edu.cn
+- byau.edu.cn
+- bzmc.edu.cn
+- bzpt.edu.cn
+- bzu.edu.cn
+- bzuu.edu.cn
+- bzvtc.edu.cn
+- bzy.edu.cn
+- caa.edu.cn
+- cafa.edu.cn
+- cafuc.edu.cn
+- caie.edu.cn
+- caii.edu.cn
+- canvard.edu.cn
+- cap.edu.cn
+- cauc.edu.cn
+- caztc.edu.cn
+- cbyz.edu.cn
+- ccca.edu.cn
+- ccec.edu.cn
+- ccibe.edu.cn
+- ccit.edu.cn
+- ccmc.edu.cn
+- ccmu.edu.cn
+- ccmusic.edu.cn
+- ccnc.edu.cn
+- ccom.edu.cn
+- ccrw.edu.cn
+- ccsfu.edu.cn
+- ccsu.edu.cn
+- ccswust.edu.cn
+- cct.edu.cn
+- ccu.edu.cn
+- ccucm.edu.cn
+- ccufe.edu.cn
+- ccutchi.edu.cn
+- cczu.edu.cn
+- cdau.edu.cn
+- cdcas.edu.cn
+- cdct.edu.cn
+- cdgmxy.edu.cn
+- cdivtc.edu.cn
+- cdjcc.edu.cn
+- cdmc.edu.cn
+- cdnkxy.edu.cn
+- cdnu.edu.cn
+- cdnvc.edu.cn
+- cdp.edu.cn
+- cdpc.edu.cn
+- cdsu.edu.cn
+- cdtu.edu.cn
+- cduestc.edu.cn
+- cfau.edu.cn
+- cfec.edu.cn
+- cfri.edu.cn
+- chd.edu.cn
+- chenggong.edu.cn
+- chntheatre.edu.cn
+- chnu.edu.cn
+- chsnenu.edu.cn
+- chtc.edu.cn
+- chu.edu.cn
+- chzc.edu.cn
+- chzu.edu.cn
+- cicp.edu.cn
+- cidp.edu.cn
+- ciir.edu.cn
+- ciit.edu.cn
+- cipuc.edu.cn
+- cisisu.edu.cn
+- citpc.edu.cn
